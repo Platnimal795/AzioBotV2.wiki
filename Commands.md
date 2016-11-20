@@ -5,7 +5,10 @@
 
 <hr>
 
-<p>When using a command, you must first enter the prefix [ <code>!</code> ] - <u>EXMAPLE:</u> <strong>!commands</strong></p>
+<p>When using a command, you must first enter the prefix [ <code>!</code> ] - <u>EXMAPLE:</u> <strong>!commands</strong
+</p>
+<p>Please NOTE: Some commands may not be working and/or will be edited/fixed/removed.
+</p>
 
 <hr>
 
