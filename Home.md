@@ -5,9 +5,9 @@ A friendly fork of several other bots, designed to assist Tinychat users and mod
 <br><br>
 
 Other Sub-links:
-+ <a href="https://github.com/Platnimal795/AzioBot/wiki/Requirements">Requirements</a>
-+ <a href="https://github.com/Platnimal795/AzioBot/wiki/Commands">Commands</a>
-+ <a href="https://github.com/Platnimal795/AzioBot/wiki/FAQ">FAQ</a>
++ <a href="https://github.com/Platnimal795/AzioBotV2/wiki/Requirements">Requirements</a>
++ <a href="https://github.com/Platnimal795/AzioBotV2/wiki/Commands">Commands</a>
++ <a href="https://github.com/Platnimal795/AzioBotV2/wiki/FAQ">FAQ</a>
 
 \* _(If links are down, please allow me some time to fix)_
 
