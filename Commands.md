@@ -1,4 +1,3 @@
-<div class="markdown-body">
 <h1>
 <strong>All Commands</strong>
 </h1>
@@ -84,12 +83,12 @@
 <tr>
 <td align="left">spy</td>
 <td align="left">Shows how many users, mods and broadcasters are in a room.</td>
-<td align="left"><code>spy</code></td>
+<td align="left"><code>spy <strong>theskwadhangout</strong></code></td>
 </tr>
 <tr>
 <td align="left">acspy</td>
 <td align="left">Show information about any account.</td>
-<td align="left"><code>acspy</code></td>
+<td align="left"><code>acspy <strong>theskwadhangout</strong></code></td>
 </tr>
 </tbody>
 </table>
@@ -346,5 +345,3 @@
 </tr>
 </tbody>
 </table>
-
-      </div>
