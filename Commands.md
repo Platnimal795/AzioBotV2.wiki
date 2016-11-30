@@ -191,11 +191,6 @@
 </td>
 </tr>
 <tr>
-<td align="left">sc</td>
-<td align="left">Start a SoundCloud link.</td>
-<td align="left"><code>sc https://soundcloud.com/sanholobeats/san-holo-we-rise</code></td>
-</tr>
-<tr>
 <td align="left">delete</td>
 <td align="left">Delete item(s) by index.</td>
 <td align="left">
@@ -335,11 +330,6 @@
 <td align="left">
 <code>ytme https://www.youtube.com/watch?v=cNF_wvZ-bDI</code> <strong>OR</strong> <code>ytme Kevin MacLeod RetroFuture Dirty</code> <strong>OR</strong> <code>ytme cNF_wvZ-bDI</code>
 </td>
-</tr>
-<tr>
-<td align="left">scme</td>
-<td align="left">Play a SoundCloud track for only one user.</td>
-<td align="left"><code>scme song name</code></td>
 </tr>
 <tr>
 <td align="left">stopme</td>
