@@ -1,5 +1,5 @@
 <h1>
-<strong>All Commands</strong>
+<strong>The Official AzioBot Commands | PLEASE DON'T ABUSE THEM</strong>
 </h1>
 
 <hr>
