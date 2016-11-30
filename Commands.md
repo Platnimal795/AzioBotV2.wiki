@@ -13,7 +13,7 @@
 <hr>
 
 <h2>
-<a id="user-content-moderator--botter-only-commands" class="anchor" href="#moderator--botter-only-commands" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a><strong>Moderator / Botter Only Commands:</strong>
+<a id="user-content-moderator--botter-only-commands" class="anchor" href="#moderator--botter-only-commands" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a><strong>General Only Commands:</strong>
 </h2>
 
 <hr>
@@ -39,57 +39,6 @@
 <strong>Bot must be owner</strong> Remove a stated account from mod in the room.</td>
 <td align="left"><code>rmod johnaccount</code></td>
 </tr>
-<tr>
-<td align="left">dir</td>
-<td align="left">
-<strong>Bot must be owner</strong> Make the room visible/invisible in the public directory.</td>
-<td align="left"><code>dir</code></td>
-</tr>
-<tr>
-<td align="left">p2t</td>
-<td align="left">
-<strong>Bot must be owner</strong> Set push2talk in the room.</td>
-<td align="left"><code>p2t</code></td>
-</tr>
-<tr>
-<td align="left">gr</td>
-<td align="left">
-<strong>Bot must be owner</strong> Set greenroom in the room.</td>
-<td align="left"><code>gr</code></td>
-</tr>
-<tr>
-<td align="left">crb</td>
-<td align="left">
-<strong>Bot must be owner</strong> Set all the bans to be cleared in the room.</td>
-<td align="left"><code>crb</code></td>
-</tr>
-<tr>
-<td align="left">rs</td>
-<td align="left">
-<strong>Bot must be owner</strong> Prints all the relevant room information from the room settings.</td>
-<td align="left"><code>rs</code></td>
-</tr>
-<tr>
-<td align="left">autoclose</td>
-<td align="left">Toggle the automatic closing of guests/newusers/mobiles users who start broadcasting.</td>
-<td align="left"><code>autoclose</code></td>
-</tr>
-<tr>
-<td align="left">autourl</td>
-<td align="left">Toggle resolving of URLs posted and printing the website titles.</td>
-<td align="left"><code>autourl</code></td>
-</tr>
-<tr>
-<td align="left">autopm</td>
-<td align="left">Toggles automatic room private message.</td>
-<td align="left"><code>autopm</code></td>
-</tr>
-<tr>
-<td align="left">privateroom</td>
-<td align="left">Toggles the "privateroom" setting in the flash client.</td>
-<td align="left"><code>privateroom</code></td>
-</tr>
-<tr>
 <td align="left">ba</td>
 <td align="left">
 <strong>B</strong>ad <strong>A</strong>ccount autobanning.</td>
