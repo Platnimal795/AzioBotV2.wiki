@@ -39,30 +39,6 @@
 <strong>Bot must be owner</strong> Remove a stated account from mod in the room.</td>
 <td align="left"><code>rmod johnaccount</code></td>
 </tr>
-<td align="left">setaccount</td>
-<td align="left">
-<strong>B</strong>ad <strong>A</strong>ccount autobanning.</td>
-<td align="left"><code>ba spammeraccount</code></td>
-</tr>
-<tr>
-<td align="left">setnick</td>
-<td align="left">
-<strong>B</strong>ad <strong>N</strong>ickname autobanning (stored persistently).</td>
-<td align="left"><code>setnick CurseWordNick</code></td>
-</tr>
-<tr>
-<td align="left">setword</td>
-<td align="left">
-<strong>B</strong>ad <strong>S</strong>tring autoban (stored persistently).</td>
-<td align="left">
-<code>setword malwaresite.com</code> <strong>OR</strong> <code>bs hate speech</code>
-</td>
-</tr>
-<tr>
-<td align="left">ban</td>
-<td align="left">Ban <strong>ANYONE</strong> (except moderators - see PM Commands). Reminder: auto-completion of names via the <em>tab key allows for speed and avoidance of mistakes</em>.</td>
-<td align="left"><code>ban InappropriateCam</code></td>
-</tr>
 <tr>
 <td align="left">promote</td>
 <td align="left">Gives specified user the right to bot; banning, kicking, YouTube, SoundCloud etc...</td>
@@ -74,71 +50,16 @@
 <td align="left"><code>camblock creepyguy</code></td>
 </tr>
 <tr>
-<td align="left">close</td>
-<td align="left">Closes a specified user's broadcasting camera.</td>
-<td align="left"><code>close Nickname123</code></td>
-</tr>
-<tr>
-<td align="left">cleverbot</td>
-<td align="left">Toggles use of CleverBot in the room via Instant or the !cb command.</td>
-<td align="left"><code>cleverbot</code></td>
-</tr>
-<tr>
-<td align="left">clr</td>
+<td align="left">clear</td>
 <td align="left">Clears the text chat.</td>
-<td align="left"><code>clr</code></td>
-</tr>
-<tr>
-<td align="left">forgive</td>
-<td align="left">Unbans a user from the room.</td>
-<td align="left"><code>forgive BannedNickName</code></td>
-</tr>
-<tr>
-<td align="left">guests</td>
-<td align="left">Toggles banning of guest nickname changes (<em>guest-43521</em> changed nickname to <em>guest-666</em>).</td>
-<td align="left"><code>guests</code></td>
-</tr>
-<tr>
-<td align="left">kick</td>
-<td align="left">Kick (ban and instantly forgive) a specified user in the room.</td>
-<td align="left"><code>kick SteveCam</code></td>
-</tr>
-<tr>
-<td align="left">kill</td>
-<td align="left">Murders (<em>disconnects</em>) the bot instance. Only the Owner or Super-mod may issue this command.</td>
-<td align="left"><code>kill</code></td>
+<td align="left"><code>clear</code></td>
 </tr>
 <tr>
 <td align="left">list</td>
 <td align="left">Shows info of different lists/files.</td>
 <td align="left">
-<code>list bn</code> <strong>OR</strong> <code>list bs</code> <strong>OR</strong> <code>list ba</code>
+<code>list badaccounts</code> <strong>OR</strong> <code>list badnicknames</code> <strong>OR</strong> <code>list badwords</code>
 </td>
-</tr>
-<tr>
-<td align="left">mobiles</td>
-<td align="left">Toggles the banning of mobile users.</td>
-<td align="left"><code>mobiles</code></td>
-</tr>
-<tr>
-<td align="left">mute</td>
-<td align="left">Mutes the entire room.</td>
-<td align="left"><code>mute</code></td>
-</tr>
-<tr>
-<td align="left">newuser</td>
-<td align="left">Toggles the autobanning of "newuser" nicknames.</td>
-<td align="left"><code>newuser</code></td>
-</tr>
-<tr>
-<td align="left">playlist</td>
-<td align="left">Toggles the playlist mode to enable the use of a media playlist.</td>
-<td align="left"><code>playlist</code></td>
-</tr>
-<tr>
-<td align="left">publicmedia</td>
-<td align="left">Toggles the public media mode to allow any user in the room to freely add media to the playlist. This is only enabled if the media playlist is turned on (for spam prevention).</td>
-<td align="left"><code>publicmedia</code></td>
 </tr>
 <tr>
 <td align="left">protect</td>
@@ -146,51 +67,9 @@
 <td align="left"><code>protect Charles</code></td>
 </tr>
 <tr>
-<td align="left">p2tnow</td>
-<td align="left">Forces room wide push2talk on all non-moderators.</td>
-<td align="left"><code>p2tnow</code></td>
-</tr>
-<tr>
 <td align="left">reboot</td>
 <td align="left">Reconnect the bot. If reconnection fails, time to retry doubles. May need to solve ReCaptcha.</td>
 <td align="left"><code>reboot</code></td>
-</tr>
-<tr>
-<td align="left">rm</td>
-<td align="left">Delete item(s) by index.</td>
-<td align="left">
-<code>rm 4</code> <strong>OR</strong> <code>rm 1,3,5</code> <strong>OR</strong> <code>rm 2:8</code>
-</td>
-</tr>
-<tr>
-<td align="left">rmba</td>
-<td align="left">Remove a <strong>B</strong>ad <strong>A</strong>ccount from autoban.</td>
-<td align="left"><code>rmba bannedaccount</code></td>
-</tr>
-<tr>
-<td align="left">rmbn</td>
-<td align="left">Remove a <strong>B</strong>ad <strong>N</strong>ick from autoban.</td>
-<td align="left"><code>rmba cursewordnick</code></td>
-</tr>
-<tr>
-<td align="left">rmbs</td>
-<td align="left">Remove a <strong>B</strong>ad <strong>S</strong>tring from autoban.</td>
-<td align="left"><code>rmbs curseword</code></td>
-</tr>
-<tr>
-<td align="left">sleep</td>
-<td align="left">Sleeps the bot and all command access to it (except !pmme) until it is given !wakeup.</td>
-<td align="left"><code>sleep</code></td>
-</tr>
-<tr>
-<td align="left">snap</td>
-<td align="left">Ban/kick users who take snapshots of the room.</td>
-<td align="left"><code>snap</code></td>
-</tr>
-<tr>
-<td align="left">spam</td>
-<td align="left">Toggle spam control.</td>
-<td align="left"><code>spam</code></td>
 </tr>
 <tr>
 <td align="left">topic</td>
@@ -198,9 +77,14 @@
 <td align="left"><code>topic * CAM UP AND HAVE FUN! *</code></td>
 </tr>
 <tr>
-<td align="left">uinfo</td>
-<td align="left">Looks up information about a user via nickname.</td>
-<td align="left"><code>uinfo NickName</code></td>
+<td align="left">topicis</td>
+<td align="left">Shows what the room topic is.</td>
+<td align="left"><code>topicis</code></td>
+</tr>
+<tr>
+<td align="left">spy</td>
+<td align="left">Shows how many users, mods and broadcasters are in a room.</td>
+<td align="left"><code>spy</code></td>
 </tr>
 </tbody>
 </table>
