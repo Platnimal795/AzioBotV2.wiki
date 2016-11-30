@@ -109,10 +109,10 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">setaccount</td>
+<td align="left">setacc</td>
 <td align="left">
 <strong>B</strong>ad <strong>A</strong>ccount autobanning.</td>
-<td align="left"><code>ba spammeraccount</code></td>
+<td align="left"><code>setacc spammeraccount</code></td>
 </tr>
 <tr>
 <td align="left">setnick</td>
