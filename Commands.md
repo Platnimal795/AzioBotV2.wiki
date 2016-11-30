@@ -39,10 +39,24 @@
 <strong>Bot must be owner</strong> Remove a stated account from mod in the room.</td>
 <td align="left"><code>rmod johnaccount</code></td>
 </tr>
-<td align="left">ba</td>
+<td align="left">setaccount</td>
 <td align="left">
 <strong>B</strong>ad <strong>A</strong>ccount autobanning.</td>
 <td align="left"><code>ba spammeraccount</code></td>
+</tr>
+<tr>
+<td align="left">setnick</td>
+<td align="left">
+<strong>B</strong>ad <strong>N</strong>ickname autobanning (stored persistently).</td>
+<td align="left"><code>setnick CurseWordNick</code></td>
+</tr>
+<tr>
+<td align="left">setword</td>
+<td align="left">
+<strong>B</strong>ad <strong>S</strong>tring autoban (stored persistently).</td>
+<td align="left">
+<code>setword malwaresite.com</code> <strong>OR</strong> <code>bs hate speech</code>
+</td>
 </tr>
 <tr>
 <td align="left">ban</td>
@@ -50,23 +64,9 @@
 <td align="left"><code>ban InappropriateCam</code></td>
 </tr>
 <tr>
-<td align="left">bn</td>
-<td align="left">
-<strong>B</strong>ad <strong>N</strong>ickname autobanning (stored persistently).</td>
-<td align="left"><code>bn CurseWordNick</code></td>
-</tr>
-<tr>
-<td align="left">botter</td>
+<td align="left">promote</td>
 <td align="left">Gives specified user the right to bot; banning, kicking, YouTube, SoundCloud etc...</td>
-<td align="left"><code>botter Charles</code></td>
-</tr>
-<tr>
-<td align="left">bs</td>
-<td align="left">
-<strong>B</strong>ad <strong>S</strong>tring autoban (stored persistently).</td>
-<td align="left">
-<code>bs malwaresite.com</code> <strong>OR</strong> <code>bs hate speech</code>
-</td>
+<td align="left"><code>promote Charles</code></td>
 </tr>
 <tr>
 <td align="left">camblock</td>
