@@ -1,5 +1,8 @@
 <h1>
-<strong>The Official AzioBot Commands | PLEASE DON'T ABUSE THEM</strong>
+<strong>The Official AzioBot Commands</strong>
+</h1>
+<h1>
+<strong>PLEASE DON'T ABUSE THEM</strong>
 </h1>
 
 <hr>
