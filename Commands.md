@@ -15,7 +15,7 @@
 <hr>
 
 <h2>
-<strong>General | Standard Commands</strong>
+<strong>(OWNER) General | Standard Commands</strong>
 </h2>
 
 <hr>
@@ -97,7 +97,7 @@
 </table>
 
 <h3>
-<strong>Captain & Lieutenant | Standard Commands</strong>
+<strong>(MOD / TEMP MOD) Captain & Lieutenant | Standard Commands</strong>
 </h3>
 
 <hr>
@@ -169,7 +169,7 @@
 </table>
 
 <h2>
-</a><strong>Captain & Lieutenant - Media Commands</strong>
+</a><strong>(MOD / TEMP MOD) Captain & Lieutenant - Media Commands</strong>
 </h2>
 
 <hr>
@@ -221,7 +221,7 @@
 </table>
 
 <h3>
-<strong>Recruit & Guest | Standard Commands</strong>
+<strong>(NORMAL USERS) Recruit & Guest | Standard Commands</strong>
 </h3>
 
 <hr>
@@ -298,7 +298,7 @@
 
 
 <h3>
-<strong>Recruit & Guest | Media Commands</strong>
+<strong>(NORMAL USERS)Recruit & Guest | Media Commands</strong>
 </h3>
 
 <hr>
